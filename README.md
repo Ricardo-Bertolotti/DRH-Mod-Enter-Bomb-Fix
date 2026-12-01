@@ -1,7 +1,15 @@
 # Enter Bomb Fix
 
-A mod for [Dungeon Rampage Haxe](https://github.com/Tutez64/Dungeon-Rampage-Haxe), made from [DRH-Mods-Template](https://github.com/Tutez64/DRH-Mods-Template): [Making a mod](https://github.com/Tutez64/Dungeon-Rampage-Haxe/blob/master/docs/making-a-mod.md) gives the next steps.
+A mod for [Dungeon Rampage Haxe](https://github.com/Tutez64/Dungeon-Rampage-Haxe), made from [DRH-Mods-Template](https://github.com/Tutez64/DRH-Mods-Template).
 
 <!-- drh:show -->
-What the mod does and how to use it: the launcher shows this part on the mod's page.
+When your hero dies, the revive panel opens with its revive button selected, so pressing Enter (or a controller's select button) to say something spends a health bomb.
+
+With this mod, the panel opens with the chat selected instead: Enter opens the chat, as anywhere else. To revive with a bomb, click its button, or move to it with the arrows or the D-pad and press Enter.
+
+Nothing to set. Display only: nothing is pressed for you and nothing is sent to the server. No key is bound.
 <!-- /drh:show -->
+
+## License
+
+GPL-3.0, see [LICENSE](LICENSE).
